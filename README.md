@@ -2,13 +2,15 @@
 
 Interactive retail sales dashboard built with **Streamlit** and **Plotly** (BIDM – Section 5, Assignment 3).
 
-🔗 **Live app:** `PASTE_YOUR_STREAMLIT_URL_HERE`
+🔗 **Live app:** [https://bi-dashboard-kdkpzqmcrqdrnnun5cuh2i.streamlit.app/](https://bi-dashboard-kdkpzqmcrqdrnnun5cuh2i.streamlit.app/)
 
 ## Screenshots
 
-> Add 2–3 screenshots of the running dashboard to a `screenshots/` folder and link them here:
->
-> `![Dashboard overview](screenshots/overview.png)`
+<!-- Add your screenshots to a screenshots/ folder, then uncomment the lines below -->
+<!--
+![Dashboard overview](screenshots/overview.png)
+![Filters and drill-down](screenshots/drilldown.png)
+-->
 
 ## Features
 
